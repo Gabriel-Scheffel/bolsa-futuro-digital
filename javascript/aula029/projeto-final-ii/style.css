@@ -49,13 +49,6 @@
     box-sizing: border-box;
 }
 
-html {
-    /* Rolagem suave ao clicar nos links do menu */
-    scroll-behavior: smooth;
-    /* Deixa espaço para o cabeçalho fixo quando a página rola até uma seção */
-    scroll-padding-top: 80px;
-}
-
 body {
     background-color: var(--fundo);
     color: var(--texto);
@@ -80,6 +73,7 @@ strong, b {
 }
 
 /* ---------- Classes reutilizáveis ---------- */
+header,
 main,
 footer {
     width: calc(100% - 32px);
@@ -88,7 +82,7 @@ footer {
 
 section {
     padding: 56px 0;
-    border-bottom: 1px solid var(--borda);
+    border-top: 1px solid var(--borda);
 }
 
 .titulo-secao {
@@ -127,7 +121,7 @@ section {
 }
 
 .botao-contorno {
-    background-color: transparent;
+    background-color: var(--fundo);
     color: var(--destaque);
 }
 
@@ -136,18 +130,13 @@ section {
     color: white;
 }
 
-/* ---------- Cabeçalho fixo ---------- */
+/* ---------- Cabeçalho ---------- */
 header {
-    position: sticky;
-    top: 0;
-    z-index: 10;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 8px;
-    padding: 12px 16px;
-    background-color: rgba(8, 15, 38, 0.92);
-    border-bottom: 1px solid var(--borda);
+    padding: 16px 0;
 }
 
 .logo {
@@ -185,6 +174,7 @@ nav a:hover {
     text-align: center;
     gap: 28px;
     padding-top: 48px;
+    border-top: none;
 }
 
 .avatar {
@@ -313,10 +303,14 @@ nav a:hover {
     font-size: 26px;
     text-align: center;
     background-size: cover;
-    background-position: center;
-    /* Escurece a foto (multiplicando pelo cinza) para o título branco ficar legível */
-    background-color: rgb(120, 120, 120);
-    background-blend-mode: multiply;
+    background-position: center center;
+}
+
+/* Fundo escuro e transparente atrás do título, para ele ficar legível sobre a foto */
+.projeto-capa p {
+    background-color: rgba(8, 15, 38, 0.75);
+    padding: 6px 16px;
+    border-radius: 12px;
 }
 
 .capa-tempo {
@@ -337,12 +331,13 @@ nav a:hover {
 
 .capa-calculadora {
     background-image: url('calculadora.jpg');
-    background-position: center 25%;
+    background-position: center top;
 }
 
 .projeto-corpo {
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
     flex-grow: 1;
     padding: 22px 24px 24px;
 }
@@ -375,9 +370,6 @@ nav a:hover {
 }
 
 .link-projeto {
-    /* margin-top auto empurra o link para o fim do cartão:
-       assim todos os links ficam alinhados, mesmo com textos de tamanhos diferentes */
-    margin-top: auto;
     font-weight: 500;
     text-decoration: none;
 }
@@ -391,10 +383,6 @@ nav a:hover {
 }
 
 /* ---------- Contato ---------- */
-#contato {
-    border-bottom: none;
-}
-
 .contato-grade {
     display: grid;
     gap: 16px;
@@ -406,7 +394,6 @@ nav a:hover {
     color: var(--texto);
     text-decoration: none;
     font-weight: 500;
-    overflow-wrap: anywhere;
     transition: border-color 0.2s;
 }
 
@@ -435,15 +422,15 @@ footer {
 
 /* ---------- Tablet ---------- */
 @media (min-width: 700px) {
+    header,
     main,
     footer {
-        width: min(100% - 64px, 1100px);
+        width: min(calc(100% - 64px), 1100px);
     }
 
     header {
         flex-direction: row;
         justify-content: space-between;
-        padding: 16px max(32px, (100% - 1100px) / 2);
     }
 
     #inicio {
