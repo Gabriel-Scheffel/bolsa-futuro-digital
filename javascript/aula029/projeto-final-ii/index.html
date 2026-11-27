@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfólio de Seu Nome: projetos e exercícios de HTML, CSS e JavaScript.">
+    <title>Seu Nome · Portfólio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho fixo com o menu de navegação -->
+    <header id="topo">
+        <a href="#inicio" class="logo">SN</a>
+        <nav>
+            <a href="#sobre">Sobre</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#exercicios">Exercícios</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Apresentação -->
+        <section id="inicio">
+            <div class="avatar">SN</div>
+            <div class="inicio-texto">
+                <p class="saudacao">Olá, eu sou</p>
+                <h1>Seu Nome</h1>
+                <p class="cargo">Desenvolvedor(a) Front-end em formação</p>
+                <p class="resumo">
+                    Crio páginas web com HTML, CSS e JavaScript. Aqui estão os projetos e
+                    exercícios que desenvolvi no curso de Front-end do Bolsa Futuro Digital.
+                </p>
+                <div class="botoes">
+                    <a href="#projetos" class="botao">Ver projetos</a>
+                    <a href="#contato" class="botao botao-contorno">Fale comigo</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sobre mim e formação -->
+        <section id="sobre">
+            <h2 class="titulo-secao">Sobre mim</h2>
+            <div class="sobre-grade">
+                <div class="sobre-texto">
+                    <p>
+                        Escreva aqui um parágrafo curto sobre você: de onde é, o que gosta de fazer
+                        e como chegou à programação.
+                    </p>
+                    <p>
+                        Conte também o que você busca agora: um estágio, o primeiro emprego na área,
+                        projetos como freelancer ou continuar estudando.
+                    </p>
+                    <ul class="dados">
+                        <li><strong>Cidade:</strong> Sua cidade, UF</li>
+                        <li><strong>Interesses:</strong> desenvolvimento web, design, tecnologia</li>
+                        <li><strong>Idiomas:</strong> Português (nativo), Inglês (básico)</li>
+                    </ul>
+                </div>
+
+                <div class="cartao formacao">
+                    <h3>Formação</h3>
+                    <div class="item-formacao">
+                        <p class="periodo">2026</p>
+                        <p class="curso">Desenvolvimento Front-end</p>
+                        <p class="instituicao">Bolsa Futuro Digital</p>
+                        <p>HTML5, CSS3 e JavaScript, com projetos práticos.</p>
+                    </div>
+                    <div class="item-formacao">
+                        <p class="periodo">Ano de conclusão</p>
+                        <p class="curso">Ensino Médio</p>
+                        <p class="instituicao">Nome da escola</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Habilidades -->
+        <section id="habilidades">
+            <h2 class="titulo-secao">Habilidades</h2>
+            <div class="habilidades-grade">
+                <article class="cartao habilidade">
+                    <p class="habilidade-sigla html">HTML</p>
+                    <h3>Estrutura</h3>
+                    <ul>
+                        <li>Tags semânticas</li>
+                        <li>Textos, listas, links e imagens</li>
+                        <li>Tabelas</li>
+                        <li>Formulários</li>
+                        <li>iframes e multimídia</li>
+                    </ul>
+                </article>
+                <article class="cartao habilidade">
+                    <p class="habilidade-sigla css">CSS</p>
+                    <h3>Visual e layout</h3>
+                    <ul>
+                        <li>Seletores, cores e fontes</li>
+                        <li>Modelo de caixa</li>
+                        <li>Flexbox</li>
+                        <li>Grid</li>
+                        <li>Páginas responsivas com @media</li>
+                    </ul>
+                </article>
+                <article class="cartao habilidade">
+                    <p class="habilidade-sigla js">JS</p>
+                    <h3>Interatividade</h3>
+                    <ul>
+                        <li>Variáveis, condições e laços</li>
+                        <li>Funções, arrays e objetos</li>
+                        <li>Manipulação do DOM e eventos</li>
+                        <li>forEach, map e filter</li>
+                        <li>Consumo de APIs com fetch</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <!-- Projetos em destaque -->
+        <section id="projetos">
+            <h2 class="titulo-secao">Projetos em destaque</h2>
+            <div class="projetos-grade">
+                <article class="cartao projeto">
+                    <div class="projeto-capa capa-tempo">
+                        <p>Previsão do Tempo</p>
+                    </div>
+                    <div class="projeto-corpo">
+                        <h3>Previsão do Tempo</h3>
+                        <p>
+                            Busca uma cidade e mostra o tempo atual, a previsão de 7 dias e a previsão
+                            hora a hora, usando duas APIs públicas.
+                        </p>
+                        <ul class="tags">
+                            <li>HTML</li><li>CSS Grid</li><li>JavaScript</li><li>API</li>
+                        </ul>
+                        <a href="../../aula028/projeto-final-i/index.html" class="link-projeto">Ver projeto</a>
+                    </div>
+                </article>
+
+                <article class="cartao projeto">
+                    <div class="projeto-capa capa-cafe">
+                        <p>Coffee Shop</p>
+                    </div>
+                    <div class="projeto-corpo">
+                        <h3>Coffee Shop</h3>
+                        <p>
+                            Site de uma cafeteria com a história da casa, cardápio e contato.
+                            Meu primeiro site completo com HTML e CSS.
+                        </p>
+                        <ul class="tags">
+                            <li>HTML</li><li>CSS</li>
+                        </ul>
+                        <a href="../../../html-css/aula005/exercicios/index.html" class="link-projeto">Ver projeto</a>
+                    </div>
+                </article>
+
+                <article class="cartao projeto">
+                    <div class="projeto-capa capa-ficha">
+                        <p>Ficha de Personagem</p>
+                    </div>
+                    <div class="projeto-corpo">
+                        <h3>Ficha de Personagem</h3>
+                        <p>
+                            Ficha de RPG: escolha nome e classe e distribua pontos entre força,
+                            agilidade e inteligência com botões de mais e menos.
+                        </p>
+                        <ul class="tags">
+                            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+                        </ul>
+                        <a href="../../aula026/exercicio01/index.html" class="link-projeto">Ver projeto</a>
+                    </div>
+                </article>
+
+                <article class="cartao projeto">
+                    <div class="projeto-capa capa-tarefas">
+                        <p>Lista de Tarefas</p>
+                    </div>
+                    <div class="projeto-corpo">
+                        <h3>Lista de Tarefas</h3>
+                        <p>
+                            Adiciona e remove tarefas de uma lista, criando os elementos da
+                            página com JavaScript.
+                        </p>
+                        <ul class="tags">
+                            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+                        </ul>
+                        <a href="../../aula024/exercicio02/modelo.html" class="link-projeto">Ver projeto</a>
+                    </div>
+                </article>
+
+                <article class="cartao projeto">
+                    <div class="projeto-capa capa-calculadora">
+                        <p>Calculadora</p>
+                    </div>
+                    <div class="projeto-corpo">
+                        <h3>Calculadora</h3>
+                        <p>
+                            Calculadora com teclado de botões, as quatro operações e o botão de
+                            limpar, montada com grid.
+                        </p>
+                        <ul class="tags">
+                            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+                        </ul>
+                        <a href="../../aula024/exercicio01/modelo.html" class="link-projeto">Ver projeto</a>
+                    </div>
+                </article>
+
+                <article class="cartao projeto">
+                    <div class="projeto-capa capa-poa">
+                        <p>Porto Alegre</p>
+                    </div>
+                    <div class="projeto-corpo">
+                        <h3>Porto Alegre</h3>
+                        <p>
+                            Página sobre a capital gaúcha, com a história, a geografia e o clima
+                            da cidade.
+                        </p>
+                        <ul class="tags">
+                            <li>HTML</li><li>CSS</li>
+                        </ul>
+                        <a href="../../../html-css/aula004/exercicios/index.html" class="link-projeto">Ver projeto</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Todos os exercícios, separados por aula -->
+        <section id="exercicios">
+            <h2 class="titulo-secao">Exercícios do curso</h2>
+            <p class="intro-secao">
+                Todos os exercícios que fiz no curso, organizados por aula. Clique em uma aula para
+                ver a lista. Os marcados com <span class="selo">console</span> mostram o resultado
+                no Console do navegador (tecla F12).
+            </p>
+
+            <div class="exercicios-grade">
+                <!-- Módulo 1: HTML e CSS -->
+                <div class="modulo">
+                    <h3 class="modulo-titulo"><span class="habilidade-sigla html">HTML</span> HTML e CSS</h3>
+
+                    <details>
+                        <summary>Aula 01 · Primeiros passos no HTML</summary>
+                        <ul>
+                            <li><a href="../../../html-css/aula001/exercicios/ex001.html">Primeira página</a></li>
+                            <li><a href="../../../html-css/aula001/exercicios/ex002.html">Títulos</a></li>
+                            <li><a href="../../../html-css/aula001/exercicios/ex003.html">Adicionando símbolos</a></li>
+                            <li><a href="../../../html-css/aula001/exercicios/ex004.html">Meu site</a></li>
+                            <li><a href="../../../html-css/aula001/exercicios/ex005.html">Criando listas</a></li>
+                            <li><a href="../../../html-css/aula001/exercicios/ex006.html">Resumo da primeira aula</a></li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Aula 02 · Textos e primeiros estilos</summary>
+                        <ul>
+                            <li><a href="../../../html-css/aula002/exercicios/ex001.html">Título principal</a></li>
+                            <li><a href="../../../html-css/aula002/exercicios/ex002.html">Meu site: versão 1</a></li>
+                            <li><a href="../../../html-css/aula002/exercicios/ex003.html">Meu site: versão 2</a></li>
+                            <li><a href="../../../html-css/aula002/exercicios/ex004.html">Meu site: versão 3</a></li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Aula 03 · Imagens e revisão de CSS</summary>
+                        <ul>
+                            <li><a href="../../../html-css/aula003/exercicios/ex001.html">Imagens de diferentes tamanhos</a></li>
+                            <li><a href="../../../html-css/aula003/exercicios/ex002.html">Imagens de diferentes tamanhos 2</a></li>
+                            <li><a href="../../../html-css/aula003/exercicios/ex003.html">Revisão de CSS</a></li>
+                            <li><a href="../../../html-css/aula003/exercicios/ex002-aula2.html">Meu site com estilos</a></li>
+                            <li><a href="../../../html-css/aula003/exercicios/ex003-aula2.html">Meu site com estilos 2</a></li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Aula 04 e 05 · Primeiros sites</summary>
+                        <ul>
+                            <li><a href="../../../html-css/aula005/exercicios/ex-aula04/index.html">Porto Alegre: só o HTML</a></li>
+                            <li><a href="../../../html-css/aula004/exercicios/index.html">Porto Alegre: com CSS</a></li>
+                            <li><a href="../../../html-css/aula005/exercicios/index.html">Coffee Shop</a></li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Aula 07 · Tabelas</summary>
+                        <ul>
+                            <li><a href="../../../html-css/aula007/exercicios/ex01.html">Seleções campeãs mundiais</a></li>
+                            <li><a href="../../../html-css/aula007/exercicios/ex02.html">Informação nutricional</a></li>
+                            <li><a href="../../../html-css/aula007/exercicios/ex03.html">Lançamentos de jogos do mês</a></li>
+                            <li><a href="../../../html-css/aula007/exercicios/ex04.html">Fechamento semanal de um café</a></li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Aula 08 · Links e iframes</summary>
+                        <ul>
+                            <li><a href="../../../html-css/aula008/exercicios/ex01.html">Abrindo páginas locais</a></li>
+                            <li><a href="../../../html-css/aula008/exercicios/ex02.html">Sites externos em iframes</a></li>
+                            <li><a href="../../../html-css/aula008/exercicios/ex03.html">Meu site com navegação</a></li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Aula 09 e 10 · Formulários</summary>
+                        <ul>
+                            <li><a href="../../../html-css/aula009/ex01.html">Formulário de cadastro</a></li>
+                            <li><a href="../../../html-css/aula010/exercicios/index.html">Tela de login</a></li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Aula 13 · Flexbox</summary>
+                        <ul>
+                            <li><a href="../../../html-css/aula013/exercicios/menu/index.html">Menu com flexbox</a></li>
+                            <li><a href="../../../html-css/aula013/exercicios/conteudo/index.html">Conteúdo flexível</a></li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Aula 15 · Grid</summary>
+                        <ul>
+                            <li><a href="../../../html-css/aula015/exercicios/desafio01/index.html">Desafio Grid Layout</a></li>
+                            <li><a href="../../../html-css/aula015/exercicios/desafio01-b/index.html">Desafio Grid Layout: versão B</a></li>
+                        </ul>
+                    </details>
+                </div>
+
+                <!-- Módulo 2: JavaScript -->
+                <div class="modulo">
+                    <h3 class="modulo-titulo"><span class="habilidade-sigla js">JS</span> JavaScript</h3>
+
+                    <details>
+                        <summary>Aula 17 · Primeiros scripts</summary>
+                        <ul>
+                            <li><a href="../../aula017/exercicios/index.html">Calculadora simples</a></li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Aula 19 · Variáveis e entrada de dados</summary>
+                        <ul>
+                            <li><a href="../../aula019/exercicio01/modelo.html">Hora do dia</a></li>
+                            <li><a href="../../aula019/exercicio02/modelo.html">Primeiro alerta</a></li>
+                            <li><a href="../../aula019/exercicio03/modelo.html">Contador de passos</a></li>
+                            <li><a href="../../aula019/exercicio04/modelo.html">Tabuada</a></li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Aula 20 · Arrays, condições e funções</summary>
+                        <ul>
+                            <li><a href="../../aula020/exercicio01/versao-02.js">Chamada em ordem alfabética</a> <span class="selo">console</span></li>
+                            <li><a href="../../aula020/exercicio02/versao-01.js">Média das notas</a> <span class="selo">console</span></li>
+                            <li><a href="../../aula020/exercicio03/versao-01.js">Qual número é maior?</a> <span class="selo">console</span></li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Aula 21 · JavaScript na página</summary>
+                        <ul>
+                            <li><a href="../../aula021/exercicio01/modelo.html">Chamada</a></li>
+                            <li><a href="../../aula021/exercicio02/modelo.html">Média final</a></li>
+                            <li><a href="../../aula021/exercicio03/modelo.html">Maior, menor ou igual?</a></li>
+                            <li><a href="../../aula021/exercicio04/modelo.html">Verificador de idade</a></li>
+                            <li><a href="../../aula021/exercicio05/modelo.html">Análise de números</a></li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Aula 22 · Eventos e DOM</summary>
+                        <ul>
+                            <li><a href="../../aula022/exercicios/exercicio01/index.html">Clique no botão</a></li>
+                            <li><a href="../../aula022/exercicios/exercicio02/index.html">Adicionando itens a uma lista</a></li>
+                            <li><a href="../../aula022/exercicios/exercicio03/index.html">Lista com botão de remover</a></li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Aula 23 · Objetos</summary>
+                        <ul>
+                            <li><a href="../../aula023/exercicios/exercicio01.js">Catálogo de filmes</a> <span class="selo">console</span></li>
+                            <li><a href="../../aula023/exercicios/exercício02.js">Calculadora com objeto</a> <span class="selo">console</span></li>
+                            <li><a href="../../aula023/exercicios/exercicio03.js">Perfil de usuário</a> <span class="selo">console</span></li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Aula 24 · Pequenos aplicativos</summary>
+                        <ul>
+                            <li><a href="../../aula024/exercicio01/modelo.html">Calculadora</a></li>
+                            <li><a href="../../aula024/exercicio02/modelo.html">Lista de tarefas</a></li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Aula 26 · Projeto com atributos</summary>
+                        <ul>
+                            <li><a href="../../aula026/exercicio01/index.html">Ficha de personagem</a></li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Aula 27 · Operadores lógicos e métodos de arrays</summary>
+                        <ul>
+                            <li><a href="../../aula027/exercicios/exercicio01.js">Valores padrão com || e ??</a> <span class="selo">console</span></li>
+                            <li><a href="../../aula027/exercicios/exercicio02.js">Descontos com forEach</a> <span class="selo">console</span></li>
+                            <li><a href="../../aula027/exercicios/exercicio03.js">Etiquetas de preço com map</a> <span class="selo">console</span></li>
+                            <li><a href="../../aula027/exercicios/exercicio04.js">Produtos em estoque com filter</a> <span class="selo">console</span></li>
+                        </ul>
+                    </details>
+
+                    <details>
+                        <summary>Aula 28 · Projeto final I</summary>
+                        <ul>
+                            <li><a href="../../aula028/projeto-final-i/index.html">Previsão do tempo</a></li>
+                        </ul>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contato -->
+        <section id="contato">
+            <h2 class="titulo-secao">Contato</h2>
+            <p class="intro-secao">Quer conversar sobre uma vaga ou um projeto? Fale comigo por aqui:</p>
+            <div class="contato-grade">
+                <a href="mailto:seu.email@exemplo.com" class="cartao contato-item">
+                    <span class="contato-rotulo">E-mail</span>
+                    seu.email@exemplo.com
+                </a>
+                <a href="https://github.com/seu-usuario" target="_blank" class="cartao contato-item">
+                    <span class="contato-rotulo">GitHub</span>
+                    github.com/seu-usuario
+                </a>
+                <a href="https://www.linkedin.com/in/seu-usuario" target="_blank" class="cartao contato-item">
+                    <span class="contato-rotulo">LinkedIn</span>
+                    linkedin.com/in/seu-usuario
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Seu Nome · Feito com HTML e CSS no curso de Front-end do Bolsa Futuro Digital</p>
+        <a href="#inicio">Voltar ao topo</a>
+    </footer>
+</body>
+</html>
